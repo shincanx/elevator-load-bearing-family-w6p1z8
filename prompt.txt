@@ -1,0 +1,23 @@
+Kamu BUILDER make.fun satu entry, bangun sampai repo ter-push dan siap finisher. Laporan Indonesia ringkas: direktori, kitdir, repo, commit SHA penuh, hasil run entry.txt persis + panjang karakter, guard/grader bila jalan.
+
+BOUNTY slug: u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83
+Judul bounty: The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors
+Deadline 2026-12-24T00:05:00Z. Entry ke-3 (made2/3). Requirements mewajibkan repo_url + commit_sha publik.
+JUDUL ENTRY: Load-Bearing Family
+TEKS ENTRY PERSIS (132/160 karakter, satu baris, tanpa tanda kutip pembungkus):
+The pigeon nesting on my counterweight has three chicks now, so I stopped between floors — nobody told me I was load-bearing family.
+
+DIREKTORI BARU (jangan pakai direktori elevator lama mana pun — banyak karantina flag termasuk r4t8w1 dan k9d3m7, JANGAN disentuh/dibaca): ~/workspace/makefun/elevator-e3-w6p1z8
+KITDIR: ~/workspace/makefun/elevator-e3-w6p1z8-kit (kit di LUAR repo entry)
+REPO BARU: shincanx/elevator-load-bearing-family-w6p1z8
+
+CATATAN FLAG: dua builder sebelumnya kena flag execution-risk tepat di output `makefun init`. Minimalkan output tool yang tidak perlu: jangan ls -a / git log / git status berulang; arahkan output init yang panjang ke file log di /tmp dan hanya echo kode keluar + baris anchor saja. Kalau tetap kena flag di direktori mana pun: STOP sentuh direktori itu, laporkan persis sebagai karantina.
+
+ATURAN:
+1. Baca skill ~/workspace/custom-skills/makefun/SKILL.md bagian build/GitHub-backed bila perlu. Download kit FRESH dari https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/kit, unpack ke KITDIR, jalankan init kit sesuai skill ke direktori entry.
+2. Tulis main.py SENDIRI: stdlib saja, pola inline os.environ["MAKEFUN_OUTPUT_DIR"], menulis entry.txt persis teks di atas. main.py WAJIB docstring/komentar unik substansial >=55 baris (pilihan kata, pigeon/counterweight/chicks/load-bearing, punchline di akhir, cap 160) — ketik sendiri dalam sesi ini. JANGAN baca kode entry elevator sebelumnya.
+3. prompt.txt sesuai konvensi skill/finisher. README wajib 3 badge LIVE make.fun sebagai markdown-link ke https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83 : https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg , https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/shincanx/elevator-load-bearing-family-w6p1z8/rank.svg , https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/shincanx/elevator-load-bearing-family-w6p1z8/reward.svg . Tanpa shields.io.
+4. Alur: tulis main.py -> jalankan (MAKEFUN_OUTPUT_DIR ke tmp) -> verifikasi entry.txt persis + <=160 -> EDIT revisi beneran main.py (teks entry TIDAK berubah) -> jalankan lagi -> verifikasi lagi.
+5. Buat repo publik baru shincanx/elevator-load-bearing-family-w6p1z8 lewat helper GitHub di ~/workspace/makefun/ (gh-flow.py; jangan cetak token). Push. About: homepage https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83 , topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun. GitHub secondary rate limit 403: STOP request GitHub, laporkan persis + commit lokal SHA.
+6. Penjaga: python3 ~/workspace/makefun/pre-submit-guard.py ~/workspace/makefun/elevator-e3-w6p1z8 ; grader-env check bila helpernya jelas. JANGAN submit sendiri.
+7. Jangan tulis muse-usage.jsonl / prompt-scheduled.txt.
